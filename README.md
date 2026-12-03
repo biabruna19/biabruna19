@@ -28,12 +28,15 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 <div align="center">
 
 **Front-end**<br>
+
 <img src="assets/stack-front.svg" alt="HTML, CSS, JavaScript, TypeScript, Figma">
 
 **Back-end e dados**<br>
+
 <img src="assets/stack-back.svg" alt="Node.js, Express, PostgreSQL, Prisma, Python, Supabase">
 
 **Mobile** &nbsp;·&nbsp; **Ferramentas**<br>
+
 <img src="assets/stack-mobile.svg" alt="Flutter, Dart">&nbsp;&nbsp;&nbsp;<img src="assets/stack-ferramentas.svg" alt="Git, GitHub Actions, Docker, Render, Linux">
 
 </div>
