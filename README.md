@@ -1,31 +1,103 @@
-# Oi, eu sou a Beatriz 👋
+<div align="center">
 
-Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. Gosto de transformar uma ideia em algo que dá para abrir e usar. Por isso todos os meus projetos têm um link para ver funcionando.
+<img src="assets/banner.svg" alt="Olá, eu sou Beatriz Oliveira, Analista de Automação e Desenvolvedora Full Stack" width="100%">
 
-Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**.
+<img src="assets/digitando.svg" alt="Analista de Automação · Desenvolvedora Full Stack · Node.js · Flutter">
 
-## Projetos
+<a href="https://biabruna19.github.io/Portifolio/"><img src="assets/selo-portfolio.svg" alt="Portfólio" height="34"></a>&nbsp;
+<a href="https://www.linkedin.com/in/beatriz-oliveira-759867294/"><img src="assets/selo-linkedin.svg" alt="LinkedIn" height="34"></a>&nbsp;
+<a href="mailto:biabruna.1901@gmail.com"><img src="assets/selo-email.svg" alt="E-mail" height="34"></a>&nbsp;
+<a href="https://eclat-api-zlqb.onrender.com/docs"><img src="assets/selo-api.svg" alt="API Éclat no ar" height="34"></a>
 
-| | Projeto | O que é | Feito com |
-|---|---|---|---|
-| 💎 | **[Éclat Joias](https://github.com/biabruna19/Eclat)** · [ver site](https://biabruna19.github.io/Eclat/) · [API](https://eclat-api-zlqb.onrender.com/docs) | Loja de joias **full stack**: site, API REST e banco no ar. Checkout, área do cliente, painel administrativo e estoque baixado em transação | Node.js, TypeScript, Express, PostgreSQL, Prisma, Docker, GitHub Actions |
-| 🐾 | **[Orelinhas](https://github.com/biabruna19/orelinhas)** · [ver app](https://biabruna19.github.io/orelinhas/) | App para encontrar pets perdidos (meu TCC), com mural, mapa e IA que identifica a raça pela foto | Flutter, Dart, Riverpod, Supabase |
-| 🌎 | **[Conexión Migratoria](https://github.com/biabruna19/Conexion-Migratoria)** · [ver site](https://biabruna19.github.io/Conexion-Migratoria/) | Portal de acolhimento a imigrantes, com mapa dos estados, documentos, vagas e cursos em vários idiomas | HTML, CSS, JavaScript |
-| 🏥 | **[Painel de Atendimento](https://github.com/biabruna19/Painel-de-atendimento)** · [ver site](https://biabruna19.github.io/Painel-de-atendimento/) | Sistema de senhas para hospital, com fila ao vivo, chamada por voz no modo TV e agendamento | HTML, CSS, JavaScript, Web Speech API |
-| ⛅ | **[Clima Brasil](https://github.com/biabruna19/App-Metereologico)** · [ver app](https://biabruna19.github.io/App-Metereologico/) | Previsão do tempo com localização atual, 24 horas, 7 dias e favoritos | Flutter, Dart, API REST, testes |
+</div>
 
-## O que eu uso
+<img src="assets/linha.svg" width="100%" alt="">
 
-**Front-end:** HTML · CSS · JavaScript · Flutter · Dart
-**Back-end e dados:** Node.js · TypeScript · Express · PostgreSQL · Prisma · SQL · Python · Supabase
-**Ferramentas:** Git · GitHub Actions · Docker · Render · Figma · Playwright
+### 👩🏻‍💻 Sobre mim
 
-## Agora estou
+Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. Gosto de transformar uma ideia em algo que dá para abrir e usar, por isso todos os meus projetos têm um link para ver funcionando.
 
-- trabalhando com automação de processos e integração de plataformas;
-- levando o Painel de Atendimento para tempo real (WebSocket);
-- estudando back-end e boas práticas de testes.
+- ⚙️ Crio sistemas e ferramentas que **automatizam processos** e integram plataformas
+- 🌐 Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**
+- 🌱 Agora: levando o Painel de Atendimento para **tempo real com WebSocket**
+- 📍 Carapicuíba, SP
 
-## Contato
+<img src="assets/linha.svg" width="100%" alt="">
 
-[LinkedIn](https://www.linkedin.com/in/beatriz-oliveira-759867294/) · [Portfólio](https://github.com/biabruna19/Portifolio) · biabruna.1901@gmail.com
+### 🛠️ Tecnologias
+
+<div align="center">
+
+**Front-end**<br>
+<img src="assets/stack-front.svg" alt="HTML, CSS, JavaScript, TypeScript, Figma">
+
+**Back-end e dados**<br>
+<img src="assets/stack-back.svg" alt="Node.js, Express, PostgreSQL, Prisma, Python, Supabase">
+
+**Mobile** &nbsp;·&nbsp; **Ferramentas**<br>
+<img src="assets/stack-mobile.svg" alt="Flutter, Dart">&nbsp;&nbsp;&nbsp;<img src="assets/stack-ferramentas.svg" alt="Git, GitHub Actions, Docker, Render, Linux">
+
+</div>
+
+<img src="assets/linha.svg" width="100%" alt="">
+
+### 🚀 Projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://biabruna19.github.io/Eclat/"><img src="assets/projetos/eclat.webp" alt="Éclat Joias"></a>
+<h4>💎 Éclat Joias · <i>full stack</i></h4>
+Loja de joias com site, <b>API REST</b> e banco <b>PostgreSQL</b> no ar: checkout, área do cliente, painel administrativo e estoque em transação.<br><br>
+<code>Node.js</code> <code>TypeScript</code> <code>Express</code> <code>PostgreSQL</code> <code>Docker</code><br><br>
+<a href="https://biabruna19.github.io/Eclat/">Ver site</a> · <a href="https://eclat-api-zlqb.onrender.com/docs">API</a> · <a href="https://github.com/biabruna19/Eclat">Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://biabruna19.github.io/orelinhas/"><img src="assets/projetos/orelinhas.webp" alt="Orelinhas"></a>
+<h4>🐾 Orelinhas · <i>TCC</i></h4>
+App para reencontrar pets perdidos, com mural, mapa e <b>IA que identifica a raça</b> pela foto e avisa o dono.<br><br>
+<code>Flutter</code> <code>Dart</code> <code>Riverpod</code> <code>Supabase</code><br><br>
+<a href="https://biabruna19.github.io/orelinhas/">Ver app</a> · <a href="https://github.com/biabruna19/orelinhas">Código</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://biabruna19.github.io/Painel-de-atendimento/"><img src="assets/projetos/painel.webp" alt="Painel de Atendimento"></a>
+<h4>🏥 Painel de Atendimento</h4>
+Sistema de senhas para hospital: fila ao vivo, <b>chamada por voz</b> no modo TV e agendamento.<br><br>
+<code>JavaScript</code> <code>Web Speech API</code><br><br>
+<a href="https://biabruna19.github.io/Painel-de-atendimento/">Ver site</a> · <a href="https://github.com/biabruna19/Painel-de-atendimento">Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://biabruna19.github.io/Conexion-Migratoria/"><img src="assets/projetos/conexion.webp" alt="Conexión Migratoria"></a>
+<h4>🌎 Conexión Migratoria</h4>
+Portal de acolhimento a imigrantes, com mapa dos estados, documentos, vagas e cursos em <b>vários idiomas</b>.<br><br>
+<code>JavaScript</code> <code>HTML</code> <code>CSS</code><br><br>
+<a href="https://biabruna19.github.io/Conexion-Migratoria/">Ver site</a> · <a href="https://github.com/biabruna19/Conexion-Migratoria">Código</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://biabruna19.github.io/App-Metereologico/"><img src="assets/projetos/clima.webp" alt="Clima Brasil"></a>
+<h4>⛅ Clima Brasil</h4>
+Previsão do tempo com localização atual, 24 horas, 7 dias e favoritos.<br><br>
+<code>Flutter</code> <code>Dart</code> <code>API REST</code><br><br>
+<a href="https://biabruna19.github.io/App-Metereologico/">Ver app</a> · <a href="https://github.com/biabruna19/App-Metereologico">Código</a>
+</td>
+<td width="50%" valign="top">
+<h4>🎓 Formação</h4>
+<b>Tecnólogo em ADS</b> · FATEC Carapicuíba · 2026<br>
+<b>Técnico em ADS</b> · ETEC Carapicuíba · 2024<br><br>
+<h4>📚 Cursos</h4>
+JavaScript (Curso em Vídeo) · Python (Meninas Programadoras USP) · Linux e IoT (Cisco) · Algoritmos
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="assets/linha.svg" width="100%" alt="">
+
+<sub>Feito com 💜 por Beatriz · <a href="https://biabruna19.github.io/Portifolio/">biabruna19.github.io/Portifolio</a></sub>
+
+</div>

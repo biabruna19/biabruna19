@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="44" viewBox="0 0 700 44">
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:600;fill:#b26bff}
+    .f{opacity:0;animation:mostra 14s infinite}
+    .f text{clip-path:inset(0 100% 0 0);animation:digita 14s steps(30) infinite}
+    .f0,.f0 text{animation-delay:0s}.f1,.f1 text{animation-delay:3.5s}.f2,.f2 text{animation-delay:7s}.f3,.f3 text{animation-delay:10.5s}
+    @keyframes mostra{0%,24.9%{opacity:1}25%,100%{opacity:0}}
+    @keyframes digita{0%{clip-path:inset(0 100% 0 0)}11.25%,22.5%{clip-path:inset(0 0 0 0)}25%,100%{clip-path:inset(0 100% 0 0)}}
+    .cursor{fill:#ff6bd6;animation:pisca 1s steps(1) infinite}
+    @keyframes pisca{50%{opacity:0}}
+  </style>
+  <g class="f f0"><text x="350" y="30" text-anchor="middle">Analista de Automação na Regra 3</text></g><g class="f f1"><text x="350" y="30" text-anchor="middle">Desenvolvedora Full Stack</text></g><g class="f f2"><text x="350" y="30" text-anchor="middle">Node.js · TypeScript · PostgreSQL</text></g><g class="f f3"><text x="350" y="30" text-anchor="middle">Flutter · Dart · Web</text></g>
+</svg>
