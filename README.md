@@ -7,7 +7,7 @@
 <a href="https://biabruna19.github.io/Portifolio/"><img src="assets/selo-portfolio.svg" alt="Portfólio" height="34"></a>&nbsp;
 <a href="https://www.linkedin.com/in/beatriz-oliveira-759867294/"><img src="assets/selo-linkedin.svg" alt="LinkedIn" height="34"></a>&nbsp;
 <a href="mailto:biabruna.1901@gmail.com"><img src="assets/selo-email.svg" alt="E-mail" height="34"></a>&nbsp;
-<a href="https://eclat-api-zlqb.onrender.com/docs"><img src="assets/selo-api.svg" alt="API Éclat no ar" height="34"></a>
+
 
 </div>
 
@@ -17,10 +17,9 @@
 
 Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. Gosto de transformar uma ideia em algo que dá para abrir e usar, por isso todos os meus projetos têm um link para ver funcionando.
 
-- ⚙️ Crio sistemas e ferramentas que **automatizam processos** e integram plataformas
-- 🌐 Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**
-- 🌱 Agora: levando o Painel de Atendimento para **tempo real com WebSocket**
-- 📍 Carapicuíba, SP
+-  Crio sistemas e ferramentas que **automatizam processos** e integram plataformas
+- Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**
+-  Carapicuíba, SP
 
 <img src="assets/linha.svg" width="100%" alt="">
 
@@ -98,6 +97,6 @@ JavaScript (Curso em Vídeo) · Python (Meninas Programadoras USP) · Linux e Io
 
 <img src="assets/linha.svg" width="100%" alt="">
 
-<sub>Feito com 💜 por Beatriz · <a href="https://biabruna19.github.io/Portifolio/">biabruna19.github.io/Portifolio</a></sub>
+<sub>Feito por Beatriz · <a href="https://biabruna19.github.io/Portifolio/">biabruna19.github.io/Portifolio</a></sub>
 
 </div>
