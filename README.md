@@ -13,7 +13,7 @@
 
 <img src="assets/linha.svg" width="100%" alt="">
 
-### 👩🏻‍💻 Sobre mim
+### Sobre mim
 
 Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. Gosto de transformar uma ideia em algo que dá para abrir e usar, por isso todos os meus projetos têm um link para ver funcionando.
 
@@ -23,7 +23,7 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 
 <img src="assets/linha.svg" width="100%" alt="">
 
-### 🛠️ Tecnologias
+### Tecnologias
 
 <div align="center">
 
@@ -43,7 +43,7 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 
 <img src="assets/linha.svg" width="100%" alt="">
 
-### 🚀 Projetos
+### Projetos
 
 <table>
 <tr>
