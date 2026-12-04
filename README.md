@@ -15,11 +15,17 @@
 
 ### Sobre mim
 
-Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. Gosto de transformar uma ideia em algo que dá para abrir e usar, por isso todos os meus projetos têm um link para ver funcionando.
+Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolvimento de Sistemas pela FATEC** e técnica pela **ETEC**. 
 
 -  Crio sistemas e ferramentas que **automatizam processos** e integram plataformas
 - Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**
 -  Carapicuíba, SP
+
+<h4>🎓 Formação</h4>
+<b>Tecnólogo em ADS</b> · FATEC Carapicuíba · 2026<br>
+<b>Técnico em ADS</b> · ETEC Carapicuíba · 2024<br><br>
+<h4>📚 Cursos</h4>
+JavaScript (Curso em Vídeo) · Python (Meninas Programadoras USP) · Linux e IoT (Cisco) · Algoritmos
 
 <img src="assets/linha.svg" width="100%" alt="">
 
@@ -87,11 +93,7 @@ Previsão do tempo com localização atual, 24 horas, 7 dias e favoritos.<br><br
 <a href="https://biabruna19.github.io/App-Metereologico/">Ver app</a> · <a href="https://github.com/biabruna19/App-Metereologico">Código</a>
 </td>
 <td width="50%" valign="top">
-<h4>🎓 Formação</h4>
-<b>Tecnólogo em ADS</b> · FATEC Carapicuíba · 2026<br>
-<b>Técnico em ADS</b> · ETEC Carapicuíba · 2024<br><br>
-<h4>📚 Cursos</h4>
-JavaScript (Curso em Vídeo) · Python (Meninas Programadoras USP) · Linux e IoT (Cisco) · Algoritmos
+
 </td>
 </tr>
 </table>
