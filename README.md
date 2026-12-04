@@ -21,7 +21,8 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 - Trabalho com **front-end web**, **Flutter** e **back-end em Node.js com PostgreSQL**
 -  Carapicuíba, SP
 
-<h4> Formação</h4>
+
+### Formação
 <b>Tecnólogo em ADS</b> · FATEC Carapicuíba · 2026<br>
 <b>Técnico em ADS</b> · ETEC Carapicuíba · 2024<br><br>
 
