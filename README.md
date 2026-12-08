@@ -92,7 +92,11 @@ Previsão do tempo com localização atual, 24 horas, 7 dias e favoritos.<br><br
 <a href="https://biabruna19.github.io/App-Metereologico/">Ver app</a> · <a href="https://github.com/biabruna19/App-Metereologico">Código</a>
 </td>
 <td width="50%" valign="top">
-
+<a href="https://alexia-confeitaria.vercel.app"><img src="assets/projetos/cardapio.webp" alt="Alexia Vitória · Confeitaria"></a>
+<h4>🎂 Alexia Vitória · Confeitaria</h4>
+Cardápio e encomendas pelo WhatsApp: pedido em etapas com <b>total na hora</b> e <b>painel com login</b> para a confeiteira editar cardápio, preços e regras.<br><br>
+<code>JavaScript</code> <code>Firebase</code> <code>Firestore</code> <code>Vercel</code><br><br>
+<a href="https://alexia-confeitaria.vercel.app">Ver site</a> · <a href="https://github.com/biabruna19/Cardapio-de-Doces">Código</a>
 </td>
 </tr>
 </table>
