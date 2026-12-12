@@ -52,6 +52,15 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://lume-planner.vercel.app"><img src="assets/projetos/lume.webp" alt="LUME · Assistente pessoal"></a>
+<h4>✨ LUME · <i>assistente pessoal</i></h4>
+App (PWA) para organizar a vida num lugar só: <b>finanças</b> com lançamento rápido em texto ("Mercado 80 reais"), contas fixas, orçamento e dívidas; <b>agenda</b>, tarefas, hábitos, rotinas, <b>lista de compras</b> e metas. Funciona <b>sem internet</b> e sincroniza com a nuvem, com <b>bloqueio por PIN ou Face ID</b>, avisos no celular, listas compartilhadas e temas.<br><br>
+<code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Supabase</code> <code>PostgreSQL</code> <code>PWA</code> <code>Playwright</code><br><br>
+<a href="https://lume-planner.vercel.app">Ver app</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://biabruna19.github.io/Eclat/"><img src="assets/projetos/eclat.webp" alt="Éclat Joias"></a>
 <h4>💎 Éclat Joias · <i>full stack</i></h4>
