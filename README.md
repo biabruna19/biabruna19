@@ -57,7 +57,7 @@ Sou **Analista de Automação na Regra 3**, tecnóloga em **Análise e Desenvolv
 <h4>✨ LUME · <i>assistente pessoal</i></h4>
 App (PWA) para organizar a vida num lugar só: <b>finanças</b> com lançamento rápido em texto ("Mercado 80 reais"), contas fixas, orçamento e dívidas; <b>agenda</b>, tarefas, hábitos, rotinas, <b>lista de compras</b> e metas. Funciona <b>sem internet</b> e sincroniza com a nuvem, com <b>bloqueio por PIN ou Face ID</b>, avisos no celular, listas compartilhadas e temas.<br><br>
 <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Vite</code> <code>Supabase</code> <code>PostgreSQL</code> <code>PWA</code> <code>Playwright</code><br><br>
-<a href="https://lume-planner.vercel.app">Ver app</a>
+<a href="https://lume-planner.vercel.app">Ver app</a> · <a href="https://github.com/biabruna19/Lume">Código</a>
 </td>
 </tr>
 <tr>
